@@ -32,11 +32,11 @@ Either writing Unicode emojis, or using colon notation (`:smile:`) will convert 
 ## Moderation
 Certain users can moderate chat
 
-# !ban <user> <reason>
+### !ban <user> <reason>
 Ban a user for a reason
 
-# !unban <user>
+### !unban <user>
 Unban a user
 
-# !say <message>
+### !say <message>
 Get RubyBot to say something, in her distinct formatting
