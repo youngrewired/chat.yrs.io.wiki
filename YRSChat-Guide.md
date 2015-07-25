@@ -4,7 +4,7 @@ RubyBot is Ruby's robot form, ready to help with your chat based needs, kindly w
 ### !help
 This command shows all available commands
 
-### !define <word>
+### !define \<word>
 Gets the definition of a word from [Lexvo](http://www.lexvo.org/).
 
 ### !dice [sides]
