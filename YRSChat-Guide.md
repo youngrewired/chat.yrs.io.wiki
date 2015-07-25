@@ -29,9 +29,14 @@ Putting a link in chat (with or without protocol) will automatically link it
 ### Emoji
 Either writing Unicode emojis, or using colon notation (`:smile:`) will convert them to cross platform image emojis. A full list of a available emojis is provided [here](http://emoji.codes/).
 
-### Basic Markdown
-YRSChat has limited markdown support
-* `_italics text`
-* `__bold text__`
-* `~~strikethrough text~~`
-* <code>&#96;code&#96;</code>
+## Moderation
+Certain users can moderate chat
+
+# !ban <user> <reason>
+Ban a user for a reason
+
+# !unban <user>
+Unban a user
+
+# !say <message>
+Get RubyBot to say something, in her distinct formatting
