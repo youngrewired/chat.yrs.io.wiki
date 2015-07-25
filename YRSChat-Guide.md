@@ -28,3 +28,9 @@ Putting a link in chat (with or without protocol) will automatically link it
 
 ### Emoji
 Either writing Unicode emojis, or using colon notation (`:smile:`) will convert them to cross platform image emojis. A full list of a available emojis is provided [here](http://emoji.codes/).
+
+### Basic Markdown
+YRSChat has limited markdown support
+* `_italics text`
+* `__bold text__`
+* `~~strikethrough text~~`
