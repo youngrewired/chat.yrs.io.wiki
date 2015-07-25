@@ -34,3 +34,4 @@ YRSChat has limited markdown support
 * `_italics text`
 * `__bold text__`
 * `~~strikethrough text~~`
+* <code>&#96;code&#96;</code>
