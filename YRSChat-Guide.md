@@ -20,7 +20,7 @@ Useful links for the Festival
 Responds with 'Pong!'. Used for checking the server is up
 
 ### !wa
-Send query to WolframAlpha. There may be a long delay. Images not supported
+Send query to WolframAlpha. There may be a long delay, due to the latency of WolframAlpha. Images not supported
 
 ## Formatting
 ### Links
@@ -37,6 +37,9 @@ Ban a user from chatting. @ symbol is optional
 
 ### /unban <user>
 Unban a user
+
+### /setrank <user> <rank>
+Set the rank of the user
 
 ### !say <message>
 Get RubyBot to say something, in her distinct formatting
