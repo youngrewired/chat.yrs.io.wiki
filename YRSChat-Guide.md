@@ -32,10 +32,10 @@ Either writing Unicode emojis, or using colon notation (`:smile:`) will convert 
 ## Moderation
 Certain users can moderate chat
 
-### !ban <user> <reason>
-Ban a user for a reason
+### /ban [@]<user>
+Ban a user from chatting. @ symbol is optional
 
-### !unban <user>
+### /unban <user>
 Unban a user
 
 ### !say <message>
