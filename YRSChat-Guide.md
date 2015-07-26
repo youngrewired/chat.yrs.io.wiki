@@ -19,7 +19,7 @@ Useful links for the Festival
 ### !ping
 Responds with 'Pong!'. Used for checking the server is up
 
-### !wa
+### !wa \<query>
 Send query to WolframAlpha. There may be a long delay, due to the latency of WolframAlpha. Images not supported
 
 ## Formatting
@@ -32,14 +32,14 @@ Either writing Unicode emojis, or using colon notation (`:smile:`) will convert 
 ## Moderation
 Certain users can moderate chat
 
-### /ban [@]<user>
+### /ban [@]\<user>
 Ban a user from chatting. @ symbol is optional
 
-### /unban <user>
+### /unban \<user>
 Unban a user
 
-### /setrank <user> <rank>
+### /setrank \<user> \<rank>
 Set the rank of the user
 
-### !say <message>
+### !say \<message>
 Get RubyBot to say something, in her distinct formatting
