@@ -1,5 +1,5 @@
 ## RubyBot
-RubyBot is Ruby's robot form, ready to help with your chat based needs, kindly written by [Levi](https://github.com/MrMindImplosion). In chat, RubyBot is @RubyBot, and will have the [Y] tag before her name.
+RubyBot is Ruby's robot form, ready to help with your chat based needs, kindly written by [Levi](https://github.com/MrMindImplosion). In chat, RubyBot is @RubyBot
 
 ### !help
 This command shows all available commands
